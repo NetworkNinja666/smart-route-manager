@@ -22,6 +22,12 @@ Changing system routes requires administrator privileges. The helper performs th
 
 This keeps the entire GUI from running as root, supports multiple accounts on the same Mac, and preserves recovery information across crashes. Helper registration and startup can take time; the GUI must distinguish that from an actual approval request.
 
+## Interface language
+
+From version 1.0.12, Smart Route Manager follows the preferred language selected by macOS for the app. Supported languages are English, Dutch, French, German, Spanish and Italian. A per-app language preference in macOS is honored where available. English is the fallback when none of the preferred languages is available. Relaunch the app after changing its language, as with other native macOS apps.
+
+The privileged helper uses the requesting user's app language for route messages. The language preference does not change gateway selection, destinations, route ownership or authorization. Names you entered for destinations remain your own text and are not translated.
+
 ## Destinations and DNS
 
 Add a domain name, an HTTP(S) URL or an IPv4 address. A URL is normalized to its hostname; paths are removed. A new configuration starts with GitHub as its example destination. Existing saved lists are retained during updates.

@@ -14,13 +14,14 @@ Requires **macOS 26 or later** and **Apple Silicon (M1 or later)**. This reposit
 - Preserve unchanged routes and destinations still used by another entry.
 - Keep the last valid routes during temporary DNS failures.
 - Run entirely in the menu bar, with no Dock icon.
+- Follow the macOS language preference in English, Dutch, French, German, Spanish or Italian, with English as the fallback language (from 1.0.12).
 - Pause route management, view activity and export diagnostics.
 - Remove managed routes on exit and restore temporarily overridden routes.
 - Check automatically for signed updates through GitHub Releases, or use **Check for updates** manually.
 
 ## Screenshots
 
-English documentation previews rendered from the app's SwiftUI interface using sample data, before authorization. They illustrate the controls; they do not demonstrate live routes. The current downloadable app's interface is Dutch. English button names below are accompanied by their Dutch equivalents in the guide.
+English documentation previews rendered from the app's SwiftUI interface using sample data, before authorization. They illustrate the controls; they do not demonstrate live routes. From 1.0.12, the app follows the language selected by macOS. English button names below are accompanied by their Dutch equivalents in the guide.
 
 ![Destinations, physical gateway and route status](docs/images/websites-en.png)
 
